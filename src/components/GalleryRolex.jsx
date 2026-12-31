@@ -8,9 +8,12 @@ const EASE = [0.25, 0.1, 0.25, 1];
 // video = archivo en public/videos/<video>.mp4 + portada <video>-poster.webp; w/h = tamaño del video
 const IMAGES = [
   // El orden reparte los videos (▶) entre columnas: si agregás uno, probá que no queden pegados.
+  { name: 'grava_verde_amarok_abierto_01_sin-patente', label: 'Amarok — sistema abierto' },
+  { video: 'mercedes-casa',      w: 478, h: 850, label: 'Mercedes — casa moderna' },
   { name: 'camio',                 label: 'Ford protegido' },
-  { video: 'bmw-carport',        w: 478, h: 850, label: 'BMW — bajo techo' },
   { name: 'nave',                  label: 'Corvette protegido' },
+  { video: 'bmw-carport',        w: 478, h: 850, label: 'BMW — bajo techo' },
+  { name: 'MVIMG_20261005_142826', label: 'Doble instalación' },
   { name: 'utv',                   label: 'UTV protegido' },
   { name: 'nico',                  label: 'Carmotion en uso' },
   { name: '_MG_3136',              label: 'Sistema abierto' },
@@ -21,7 +24,6 @@ const IMAGES = [
   { video: 'recorrido-interior', w: 478, h: 850, label: 'Recorrido interior' },
   { video: 'motorbike',          w: 464, h: 832, label: 'Moto — en movimiento' },
   { name: 'IMG_20260115_130739',   label: 'Detalle lateral' },
-  { name: 'MVIMG_20261005_142826', label: 'Doble instalación' },
   { name: 'wa4',                   label: 'Instalación residencial' },
   { name: 'wa5',                   label: 'Audi protegido' },
   { name: 'IMG-20261009-WA0022',   label: 'Sistema plegado' },

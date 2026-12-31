@@ -40,7 +40,7 @@ export default function AppRolex() {
 
       {/* #0a0a0a — negro cálido */}
       <div style={{ backgroundColor: '#0a0a0a' }}>
-        <PricingRolex />
+        <GalleryRolex />
       </div>
 
       {/* #0a0a0a — negro cálido */}
@@ -50,12 +50,12 @@ export default function AppRolex() {
 
       {/* #0a0a0a — negro cálido */}
       <div style={{ backgroundColor: '#0a0a0a' }}>
-        <YouTubeShowcaseRolex />
+        <PricingRolex />
       </div>
 
       {/* #0a0a0a — negro cálido */}
       <div style={{ backgroundColor: '#0a0a0a' }}>
-        <GalleryRolex />
+        <YouTubeShowcaseRolex />
       </div>
 
       {/* #0a0a0a — negro cálido */}
